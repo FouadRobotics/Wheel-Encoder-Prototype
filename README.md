@@ -71,11 +71,11 @@ Both sensors share the same 5V and GND rails. No pull-up or pull-down resistors 
 
 ### Physical Setup
 
-The holder is a short arc-shaped spacer that wraps around the axle and provides a pocket for both SS49E sensors at the correct radial distance from the magnets.
-
 ![Holder 3D preview](3d_shape.png)
 
-In this prototype the holder is attached to the axle hub using **double-sided tape**. The final version will be fixed permanently with **epoxy glue**, the same method used to secure the magnets to the wheel spokes.
+The holder is a short arc-shaped spacer that wraps around the axle and provides a pocket for both SS49E sensors at the correct radial distance from the magnets.
+
+In this prototype the holder is attached to the axle hub using **double-sided tape** (this is a prototype). The final version will be fixed permanently with **epoxy glue**, the same method used to secure the magnets to the wheel spokes.
 
 The two sensors sit flush against the inside face of the wheel — close enough for each passing magnet to produce a clear analog deflection.
 
@@ -165,4 +165,4 @@ Each rising edge on S1 or S2 represents one magnet passing the corresponding sen
 
 ## Video Demo
 
-[▶ Watch demo.mov](demo.mov)
+<video src="demo.mp4" controls width="100%"></video>
