@@ -42,7 +42,7 @@ This gives **14 pulses per revolution per sensor**, which can be used to calcula
 
 14 rectangular neodymium magnets (2 × 3 × 6 mm) are glued to the inner face of the wheel spokes, spaced evenly around the hub. The magnets are oriented so their face (the largest 3 × 6 mm face) points radially inward toward the axle, where the sensors sit.
 
-![Wheel with magnets](wheel_odom.jpeg)
+![Wheel with magnets](https://raw.githubusercontent.com/FouadRobotics/Wheel-Encoder-Prototype/media/wheel_odom.jpeg)
 
 ---
 
@@ -71,7 +71,7 @@ Both sensors share the same 5V and GND rails. No pull-up or pull-down resistors 
 
 ### Physical Setup
 
-![Holder 3D preview](3d_shape.png)
+![Holder 3D preview](https://raw.githubusercontent.com/FouadRobotics/Wheel-Encoder-Prototype/media/3d_shape.png)
 
 The holder is a short arc-shaped spacer that wraps around the axle and provides a pocket for both SS49E sensors at the correct radial distance from the magnets.
 
@@ -79,11 +79,11 @@ In this prototype the holder is attached to the axle hub using **double-sided ta
 
 The two sensors sit flush against the inside face of the wheel — close enough for each passing magnet to produce a clear analog deflection.
 
-![Sensor mount — front view](setup_view1.jpeg)
+![Sensor mount — front view](https://raw.githubusercontent.com/FouadRobotics/Wheel-Encoder-Prototype/media/setup_view1.jpeg)
 
-![Sensor mount — close-up](setup_view2.jpeg)
+![Sensor mount — close-up](https://raw.githubusercontent.com/FouadRobotics/Wheel-Encoder-Prototype/media/setup_view2.jpeg)
 
-![Sensor mount — side view](setup_view3.jpeg)
+![Sensor mount — side view](https://raw.githubusercontent.com/FouadRobotics/Wheel-Encoder-Prototype/media/setup_view3.jpeg)
 
 ---
 
@@ -165,4 +165,4 @@ Each rising edge on S1 or S2 represents one magnet passing the corresponding sen
 
 ## Video Demo
 
-<video src="demo.mp4" controls width="100%"></video>
+<video src="https://raw.githubusercontent.com/FouadRobotics/Wheel-Encoder-Prototype/media/demo.mp4" controls width="100%"></video>
