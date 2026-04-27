@@ -50,7 +50,7 @@ This gives **14 pulses per revolution per sensor**, which can be used to calcula
 
 The SS49E is a **linear ratiometric** Hall effect sensor. With no magnetic field present, its output rests near the supply midpoint (~2.5 V on a 5 V supply). A north pole drives the output higher; a south pole drives it lower. This makes it ideal for detecting magnet polarity and proximity without a threshold comparator IC.
 
-Two sensors are mounted side-by-side in a 3D-printed holder clamped to the wheel axle, with their flat sensing faces pointing inward toward the passing magnets.
+Two sensors are mounted side-by-side in a 3D-printed holder attached to the wheel axle, with their flat sensing faces pointing inward toward the passing magnets.
 
 ---
 
@@ -71,7 +71,13 @@ Both sensors share the same 5V and GND rails. No pull-up or pull-down resistors 
 
 ### Physical Setup
 
-The two sensors are held in a 3D-printed arc-shaped mount that clamps around the wheel axle hub, positioning the sensors flush against the inside face of the wheel — close enough for each passing magnet to produce a clear analog deflection.
+The holder is a short arc-shaped spacer that wraps around the axle and provides a pocket for both SS49E sensors at the correct radial distance from the magnets.
+
+![Holder 3D preview](3d_shape.png)
+
+In this prototype the holder is attached to the axle hub using **double-sided tape**. The final version will be fixed permanently with **epoxy glue**, the same method used to secure the magnets to the wheel spokes.
+
+The two sensors sit flush against the inside face of the wheel — close enough for each passing magnet to produce a clear analog deflection.
 
 ![Sensor mount — front view](setup_view1.jpeg)
 
@@ -82,10 +88,6 @@ The two sensors are held in a 3D-printed arc-shaped mount that clamps around the
 ---
 
 ### 3D-Printed Sensor Mount
-
-The holder is a short arc-shaped spacer that wraps around the axle and provides a pocket for both SS49E sensors at the correct radial distance from the magnets.
-
-![Holder 3D preview](3d_shape.png)
 
 Design files are in [`Hall Sensor Holder/`](Hall%20Sensor%20Holder/):
 
