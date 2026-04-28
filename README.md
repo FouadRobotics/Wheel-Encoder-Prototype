@@ -164,5 +164,4 @@ Each rising edge on S1 or S2 represents one magnet passing the corresponding sen
 ---
 
 ## Video Demo
-
-https://github.com/FouadRobotics/Wheel-Encoder-Prototype/blob/media/demo.mp4
+https://youtube.com/shorts/iAQwTdNhmBI?feature=share
