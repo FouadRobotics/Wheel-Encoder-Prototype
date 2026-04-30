@@ -164,4 +164,4 @@ Each rising edge on S1 or S2 represents one magnet passing the corresponding sen
 ---
 
 ## Video Demo
-https://youtube.com/shorts/homVYYQ4ED8?feature=share
+https://youtu.be/UBkFUwfwLDY
